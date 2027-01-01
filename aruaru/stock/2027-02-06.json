@@ -1,0 +1,146 @@
+{
+ "format": "aruaru",
+ "title": "【あるある】受験の前日、えんぴつを削りすぎる",
+ "topic": "受験前日の準備",
+ "hook_index": 5,
+ "hook_text": "えんぴつ＊何本＊？",
+ "beats": [
+  {
+   "text": "明日は＊本番＊",
+   "speaker": "penta",
+   "voice": "よゆ〜よゆ〜",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "smug",
+     "move": "enter_left"
+    }
+   ]
+  },
+  {
+   "text": "えんぴつ＊削る＊",
+   "speaker": "penta",
+   "voice": "ガリガリ…",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "bounce"
+    }
+   ]
+  },
+  {
+   "text": "もう＊1本＊",
+   "speaker": "penta",
+   "voice": "念のため…",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "smug",
+     "move": "wobble"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "enter_right"
+    }
+   ]
+  },
+  {
+   "text": "＊10本＊目",
+   "speaker": "keshi",
+   "voice": "多すぎない？",
+   "se": "don",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "idle"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "jump"
+    }
+   ]
+  },
+  {
+   "text": "…自分も＊えんぴつ＊",
+   "speaker": "penta",
+   "voice": "ぼくも削られる？",
+   "se": "whoosh",
+   "fx": "lines",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "shake"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "shake"
+    }
+   ]
+  },
+  {
+   "text": "＊短く＊なった",
+   "speaker": "kami",
+   "voice": "ちびた…フフフ…",
+   "se": "whoosh",
+   "fx": "flash",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "shake"
+    },
+    {
+     "who": "kami",
+     "face": "smug",
+     "move": "pop"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "jump"
+    }
+   ]
+  },
+  {
+   "text": "準備＊だけ＊満点",
+   "speaker": "keshi",
+   "voice": "それ毎回言ってるやつ〜",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "sad",
+     "move": "idle"
+    },
+    {
+     "who": "keshi",
+     "face": "smug",
+     "move": "bounce"
+    }
+   ]
+  }
+ ],
+ "tip": "持ち物は前の夜にカバンへ、朝は確認だけ",
+ "cta": "前の夜に準備する派？",
+ "hashtags": [
+  "#勉強あるある",
+  "#学生あるある",
+  "#中学生",
+  "#高校生",
+  "#受験生"
+ ]
+}

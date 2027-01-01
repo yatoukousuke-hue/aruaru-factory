@@ -1,0 +1,151 @@
+{
+ "format": "aruaru",
+ "title": "【あるある】暖房の教室、午後の授業がねむすぎる",
+ "topic": "暖房の教室",
+ "hook_index": 5,
+ "hook_text": "暖房＝＊子守歌＊",
+ "beats": [
+  {
+   "text": "教室＊ぽかぽか＊",
+   "speaker": "penta",
+   "voice": "あったか〜",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "enter_left"
+    }
+   ]
+  },
+  {
+   "text": "＊5時間目＊",
+   "speaker": "penta",
+   "voice": "よゆ〜よゆ〜",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "smug",
+     "move": "bounce"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "enter_right"
+    }
+   ]
+  },
+  {
+   "text": "まぶた＊重い＊",
+   "speaker": "keshi",
+   "voice": "あれ？",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "sad",
+     "move": "wobble"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "カクッ",
+   "speaker": "penta",
+   "voice": "……はっ！",
+   "se": "don",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "shock",
+     "move": "jump"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "jump"
+    }
+   ]
+  },
+  {
+   "text": "ノート＊暗号＊",
+   "speaker": "penta",
+   "voice": "なんて書いた？",
+   "se": "don",
+   "fx": "lines",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "shake"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "shake"
+    }
+   ]
+  },
+  {
+   "text": "＊ここテスト＊に出る",
+   "speaker": "kami",
+   "voice": "出るよ…フフフ",
+   "se": "whoosh",
+   "fx": "flash",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "shake"
+    },
+    {
+     "who": "kami",
+     "face": "smug",
+     "move": "pop"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "jump"
+    }
+   ]
+  },
+  {
+   "text": "全員＊起きる＊",
+   "speaker": "keshi",
+   "voice": "目が覚めた〜",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "shock",
+     "move": "idle"
+    },
+    {
+     "who": "keshi",
+     "face": "smug",
+     "move": "bounce"
+    }
+   ]
+  }
+ ],
+ "tip": "ねむい時は、手を動かしてメモする",
+ "cta": "午後ねむくなる派？",
+ "hashtags": [
+  "#勉強あるある",
+  "#学生あるある",
+  "#中学生",
+  "#高校生",
+  "#冬"
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "format": "tokucho",
+ "title": "【特徴】受験直前にやりがちなこと",
+ "topic": "受験直前",
+ "hook_index": 6,
+ "hook_text": "＊直前＊あるある",
+ "beats": [
+  {
+   "text": "第＊3＊位",
+   "speaker": "penta",
+   "voice": "第3位！",
+   "se": "pop",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "pop"
+    }
+   ]
+  },
+  {
+   "text": "＊新しい参考書＊",
+   "speaker": "keshi",
+   "voice": "今から買う？",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "smug",
+     "move": "wobble"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "enter_right"
+    }
+   ]
+  },
+  {
+   "text": "第＊2＊位",
+   "speaker": "penta",
+   "voice": "第2位！",
+   "se": "don",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "bounce"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "＊お守り＊がいっぱい",
+   "speaker": "keshi",
+   "voice": "カバン重い〜",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "idle"
+    },
+    {
+     "who": "keshi",
+     "face": "smug",
+     "move": "jump"
+    }
+   ]
+  },
+  {
+   "text": "第＊1＊位は…",
+   "speaker": "penta",
+   "voice": "第1位は…",
+   "se": "whoosh",
+   "fx": "lines",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "shock",
+     "move": "shake"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "shake"
+    }
+   ]
+  },
+  {
+   "text": "＊去年の自分＊に説教",
+   "speaker": "penta",
+   "voice": "もっとやれ！",
+   "se": "don",
+   "fx": "shake",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "jump"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "＊今＊からでいい",
+   "speaker": "kami",
+   "voice": "今からでいい…",
+   "se": "kira",
+   "fx": "flash",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "shock",
+     "move": "idle"
+    },
+    {
+     "who": "kami",
+     "face": "happy",
+     "move": "pop"
+    },
+    {
+     "who": "keshi",
+     "face": "happy",
+     "move": "jump"
+    }
+   ]
+  }
+ ],
+ "tip": "直前は新しいことより、まちがえた問題の見直し",
+ "cta": "直前に何する派？",
+ "hashtags": [
+  "#勉強あるある",
+  "#学生あるある",
+  "#中学生",
+  "#高校生",
+  "#受験生"
+ ]
+}

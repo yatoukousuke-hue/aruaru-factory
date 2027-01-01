@@ -1,0 +1,161 @@
+{
+ "format": "sensei",
+ "title": "【先生あるある】黒板の字、後ろの席から読めない",
+ "topic": "黒板の字",
+ "hook_index": 4,
+ "hook_text": "＊後ろの席＊の悩み",
+ "beats": [
+  {
+   "text": "＊後ろの席＊",
+   "speaker": "penta",
+   "voice": "見えるかな",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "normal",
+     "move": "enter_left"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "enter_right"
+    }
+   ]
+  },
+  {
+   "text": "黒板に＊字＊",
+   "speaker": "kami",
+   "voice": "カッカッ…",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "normal",
+     "move": "idle"
+    },
+    {
+     "who": "kami",
+     "face": "smug",
+     "move": "pop"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "…＊読めない＊",
+   "speaker": "penta",
+   "voice": "あれ何て字？",
+   "se": "don",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "shock",
+     "move": "jump"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "目を＊細める＊",
+   "speaker": "keshi",
+   "voice": "目が線になってる",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "smug",
+     "move": "wobble"
+    },
+    {
+     "who": "keshi",
+     "face": "smug",
+     "move": "bounce"
+    }
+   ]
+  },
+  {
+   "text": "「ここ＊大事＊」",
+   "speaker": "kami",
+   "voice": "ここ大事…",
+   "se": "don",
+   "fx": "lines",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "shake"
+    },
+    {
+     "who": "kami",
+     "face": "smug",
+     "move": "pop"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "shake"
+    }
+   ]
+  },
+  {
+   "text": "＊見えてない＊",
+   "speaker": "penta",
+   "voice": "どこ！？",
+   "se": "don",
+   "fx": "shake",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "shake"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "＊聞けば＊OK",
+   "speaker": "keshi",
+   "voice": "聞いてみよ〜",
+   "se": "kira",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "bounce"
+    },
+    {
+     "who": "keshi",
+     "face": "happy",
+     "move": "bounce"
+    }
+   ]
+  }
+ ],
+ "tip": "見えない時はがまんせず、先生に伝える",
+ "cta": "後ろの席すき？",
+ "hashtags": [
+  "#勉強あるある",
+  "#学生あるある",
+  "#中学生",
+  "#高校生",
+  "#先生あるある"
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "format": "aruaru",
+ "title": "【あるある】卒業式の練習、ずっと立ったり座ったり",
+ "topic": "卒業式の練習",
+ "hook_index": 4,
+ "hook_text": "＊起立＊・着席・起立",
+ "beats": [
+  {
+   "text": "卒業式の＊練習＊",
+   "speaker": "penta",
+   "voice": "がんばるぞ〜",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "enter_left"
+    },
+    {
+     "who": "keshi",
+     "face": "happy",
+     "move": "enter_right"
+    }
+   ]
+  },
+  {
+   "text": "＊起立＊！",
+   "speaker": "kami",
+   "voice": "起立…",
+   "se": "don",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "shock",
+     "move": "jump"
+    },
+    {
+     "who": "kami",
+     "face": "smug",
+     "move": "pop"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "jump"
+    }
+   ]
+  },
+  {
+   "text": "＊着席＊！",
+   "speaker": "kami",
+   "voice": "着席…",
+   "se": "don",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "normal",
+     "move": "idle"
+    },
+    {
+     "who": "kami",
+     "face": "smug",
+     "move": "idle"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "＊起立＊！",
+   "speaker": "kami",
+   "voice": "起立…",
+   "se": "don",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "shock",
+     "move": "jump"
+    },
+    {
+     "who": "kami",
+     "face": "smug",
+     "move": "idle"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "jump"
+    }
+   ]
+  },
+  {
+   "text": "＊10回＊目",
+   "speaker": "penta",
+   "voice": "足がプルプル…",
+   "se": "whoosh",
+   "fx": "lines",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "shake"
+    },
+    {
+     "who": "keshi",
+     "face": "panic",
+     "move": "shake"
+    }
+   ]
+  },
+  {
+   "text": "歌の＊練習＊へ",
+   "speaker": "keshi",
+   "voice": "まだあるの？",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "sad",
+     "move": "wobble"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "本番で＊泣く＊",
+   "speaker": "penta",
+   "voice": "練習の日々が…",
+   "se": "kira",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "sad",
+     "move": "idle"
+    },
+    {
+     "who": "keshi",
+     "face": "happy",
+     "move": "bounce"
+    }
+   ]
+  }
+ ],
+ "tip": "式の前は、水分と早寝で体調を整える",
+ "cta": "卒業式で泣く派？",
+ "hashtags": [
+  "#勉強あるある",
+  "#学生あるある",
+  "#中学生",
+  "#高校生",
+  "#卒業式"
+ ]
+}

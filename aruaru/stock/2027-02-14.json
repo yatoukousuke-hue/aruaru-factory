@@ -1,0 +1,146 @@
+{
+ "format": "aruaru",
+ "title": "【あるある】新しいノートの1ページ目だけ字がきれい",
+ "topic": "新しいノート",
+ "hook_index": 5,
+ "hook_text": "＊1ページ目＊だけ",
+ "beats": [
+  {
+   "text": "新しい＊ノート＊",
+   "speaker": "penta",
+   "voice": "ワクワク！",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "enter_left"
+    }
+   ]
+  },
+  {
+   "text": "1ページ目＊ていねい＊",
+   "speaker": "penta",
+   "voice": "完ぺきな字…",
+   "se": "kira",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "smug",
+     "move": "bounce"
+    }
+   ]
+  },
+  {
+   "text": "2ページ目",
+   "speaker": "penta",
+   "voice": "まあまあ",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "normal",
+     "move": "idle"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "enter_right"
+    }
+   ]
+  },
+  {
+   "text": "10ページ目",
+   "speaker": "keshi",
+   "voice": "くずれてきた",
+   "se": "pop",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "normal",
+     "move": "idle"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "jump"
+    }
+   ]
+  },
+  {
+   "text": "最後は＊暗号＊",
+   "speaker": "penta",
+   "voice": "……読めない",
+   "se": "don",
+   "fx": "lines",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "shake"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "shake"
+    }
+   ]
+  },
+  {
+   "text": "＊新しいノート＊買お",
+   "speaker": "kami",
+   "voice": "また買う…？",
+   "se": "whoosh",
+   "fx": "flash",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "smug",
+     "move": "shake"
+    },
+    {
+     "who": "kami",
+     "face": "smug",
+     "move": "pop"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "jump"
+    }
+   ]
+  },
+  {
+   "text": "＊くり返す＊",
+   "speaker": "keshi",
+   "voice": "それ毎回言ってるやつ〜",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "sad",
+     "move": "idle"
+    },
+    {
+     "who": "keshi",
+     "face": "smug",
+     "move": "bounce"
+    }
+   ]
+  }
+ ],
+ "tip": "きれいさより、見返して読める字",
+ "cta": "1ページ目だけきれい派？",
+ "hashtags": [
+  "#勉強あるある",
+  "#学生あるある",
+  "#中学生",
+  "#高校生",
+  "#ノート"
+ ]
+}

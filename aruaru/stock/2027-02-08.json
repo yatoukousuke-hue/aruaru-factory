@@ -1,0 +1,156 @@
+{
+ "format": "quiz",
+ "title": "【1秒クイズ】「弥生」は何月？",
+ "topic": "月の古い呼び名クイズ",
+ "hook_index": 3,
+ "hook_text": "＊3秒＊かかる人多い",
+ "beats": [
+  {
+   "text": "1秒で＊答えて＊！",
+   "speaker": "penta",
+   "voice": "1秒で答えて！",
+   "se": "pop",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "pop"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "enter_right"
+    }
+   ]
+  },
+  {
+   "text": "「＊弥生＊」は何月？",
+   "speaker": "kami",
+   "voice": "何月？フフフ…",
+   "se": "whoosh",
+   "fx": "lines",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "shock",
+     "move": "jump"
+    },
+    {
+     "who": "kami",
+     "face": "smug",
+     "move": "pop"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "3・2・1…",
+   "speaker": "keshi",
+   "voice": "3、2、1…",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "shake"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "bounce"
+    }
+   ]
+  },
+  {
+   "text": "＊4月＊！",
+   "speaker": "penta",
+   "voice": "4月！",
+   "se": "don",
+   "fx": "shake",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "smug",
+     "move": "jump"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "＊ブー＊",
+   "speaker": "keshi",
+   "voice": "ブー！3月",
+   "se": "don",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "shock",
+     "move": "jump"
+    },
+    {
+     "who": "keshi",
+     "face": "smug",
+     "move": "wobble"
+    }
+   ]
+  },
+  {
+   "text": "4月は＊卯月＊",
+   "speaker": "keshi",
+   "voice": "4月はうづき",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "sad",
+     "move": "idle"
+    },
+    {
+     "who": "keshi",
+     "face": "happy",
+     "move": "bounce"
+    }
+   ]
+  },
+  {
+   "text": "＊ひと月＊ずれた",
+   "speaker": "penta",
+   "voice": "春を先取りした",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "smug",
+     "move": "wobble"
+    },
+    {
+     "who": "keshi",
+     "face": "smug",
+     "move": "bounce"
+    }
+   ]
+  }
+ ],
+ "tip": "月の呼び名は季節の様子とセットで覚える",
+ "cta": "全部言える？",
+ "hashtags": [
+  "#勉強あるある",
+  "#学生あるある",
+  "#中学生",
+  "#高校生",
+  "#クイズ"
+ ]
+}

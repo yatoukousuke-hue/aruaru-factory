@@ -1,0 +1,157 @@
+{
+ "format": "quiz",
+ "title": "【1秒クイズ】「雪」の部首は？",
+ "topic": "漢字の部首クイズ",
+ "hook_index": 3,
+ "hook_text": "＊知ってそう＊で知らない",
+ "beats": [
+  {
+   "text": "1秒で＊答えて＊！",
+   "speaker": "keshi",
+   "voice": "1秒で答えて！",
+   "se": "pop",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "enter_left"
+    },
+    {
+     "who": "keshi",
+     "face": "happy",
+     "move": "pop"
+    }
+   ]
+  },
+  {
+   "text": "「雪」の＊部首＊は？",
+   "speaker": "kami",
+   "voice": "部首は？フフフ…",
+   "se": "whoosh",
+   "fx": "lines",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "shock",
+     "move": "jump"
+    },
+    {
+     "who": "kami",
+     "face": "smug",
+     "move": "pop"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "3・2・1…",
+   "speaker": "keshi",
+   "voice": "3、2、1…",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "shake"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "bounce"
+    }
+   ]
+  },
+  {
+   "text": "＊あめかんむり＊！",
+   "speaker": "penta",
+   "voice": "あめかんむり！",
+   "se": "don",
+   "fx": "shake",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "smug",
+     "move": "jump"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "＊正解＊！",
+   "speaker": "keshi",
+   "voice": "正解！",
+   "se": "kira",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "bounce"
+    },
+    {
+     "who": "keshi",
+     "face": "happy",
+     "move": "bounce"
+    }
+   ]
+  },
+  {
+   "text": "空から＊ふる＊もの",
+   "speaker": "keshi",
+   "voice": "雲も雷もなかま",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "idle"
+    },
+    {
+     "who": "keshi",
+     "face": "smug",
+     "move": "wobble"
+    }
+   ]
+  },
+  {
+   "text": "＊雨＊が上にいる",
+   "speaker": "penta",
+   "voice": "ずっと雨の下…",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "sad",
+     "move": "wobble"
+    },
+    {
+     "who": "keshi",
+     "face": "happy",
+     "move": "bounce"
+    }
+   ]
+  }
+ ],
+ "tip": "部首は意味のグループで覚える",
+ "cta": "1秒で言えた？",
+ "hashtags": [
+  "#勉強あるある",
+  "#学生あるある",
+  "#中学生",
+  "#高校生",
+  "#漢字",
+  "#クイズ"
+ ]
+}

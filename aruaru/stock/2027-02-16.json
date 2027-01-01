@@ -1,0 +1,157 @@
+{
+ "format": "senshuken",
+ "title": "【選手権】春休み明けに言いがちなこと選手権",
+ "topic": "春休み明け",
+ "hook_index": 6,
+ "hook_text": "＊言いがち＊ランキング",
+ "beats": [
+  {
+   "text": "春休み明け＊選手権＊",
+   "speaker": "keshi",
+   "voice": "春休み明け選手権〜！",
+   "se": "pop",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "pop"
+    },
+    {
+     "who": "keshi",
+     "face": "happy",
+     "move": "enter_right"
+    }
+   ]
+  },
+  {
+   "text": "エントリー＊1＊",
+   "speaker": "penta",
+   "voice": "早起きできない",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "sad",
+     "move": "wobble"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "＊生活リズム＊",
+   "speaker": "keshi",
+   "voice": "昼夜逆転〜",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "sad",
+     "move": "idle"
+    },
+    {
+     "who": "keshi",
+     "face": "smug",
+     "move": "bounce"
+    }
+   ]
+  },
+  {
+   "text": "エントリー＊2＊",
+   "speaker": "penta",
+   "voice": "宿題…ほぼやった",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "smug",
+     "move": "bounce"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "「ほぼ」＝＊半分＊",
+   "speaker": "keshi",
+   "voice": "ほぼとは",
+   "se": "don",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "shock",
+     "move": "jump"
+    },
+    {
+     "who": "keshi",
+     "face": "smug",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "エントリー＊3＊",
+   "speaker": "penta",
+   "voice": "クラス替えこわい",
+   "se": "whoosh",
+   "fx": "lines",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "shake"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "shake"
+    }
+   ]
+  },
+  {
+   "text": "＊優勝＊",
+   "speaker": "kami",
+   "voice": "新学期…フフフ…",
+   "se": "kira",
+   "fx": "flash",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "shake"
+    },
+    {
+     "who": "kami",
+     "face": "smug",
+     "move": "pop"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "jump"
+    }
+   ]
+  }
+ ],
+ "tip": "休みの最後の3日で朝の時間を戻す",
+ "cta": "どれ言いがち？",
+ "hashtags": [
+  "#勉強あるある",
+  "#学生あるある",
+  "#中学生",
+  "#高校生",
+  "#春休み",
+  "#新学期"
+ ]
+}

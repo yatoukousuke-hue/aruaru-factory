@@ -1,0 +1,146 @@
+{
+ "format": "aruaru",
+ "title": "【あるある】テスト中、急に鼻歌が頭の中で流れる",
+ "topic": "テスト中の脳内BGM",
+ "hook_index": 5,
+ "hook_text": "脳内＊BGM＊止まらない",
+ "beats": [
+  {
+   "text": "テスト＊開始＊",
+   "speaker": "penta",
+   "voice": "集中…",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "normal",
+     "move": "enter_left"
+    }
+   ]
+  },
+  {
+   "text": "シーン…",
+   "speaker": "penta",
+   "voice": "よし",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "smug",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "♪〜",
+   "speaker": "penta",
+   "voice": "頭の中で歌が…",
+   "se": "kira",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "shock",
+     "move": "jump"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "enter_right"
+    }
+   ]
+  },
+  {
+   "text": "＊サビ＊きた",
+   "speaker": "keshi",
+   "voice": "止まらない〜",
+   "se": "pop",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "wobble"
+    },
+    {
+     "who": "keshi",
+     "face": "smug",
+     "move": "bounce"
+    }
+   ]
+  },
+  {
+   "text": "問題が＊入らない＊",
+   "speaker": "penta",
+   "voice": "何の問題だっけ",
+   "se": "don",
+   "fx": "lines",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "shake"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "shake"
+    }
+   ]
+  },
+  {
+   "text": "＊残り5分＊",
+   "speaker": "kami",
+   "voice": "あと5分…フフフ",
+   "se": "whoosh",
+   "fx": "flash",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "shake"
+    },
+    {
+     "who": "kami",
+     "face": "smug",
+     "move": "pop"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "jump"
+    }
+   ]
+  },
+  {
+   "text": "＊2番＊まで流れた",
+   "speaker": "keshi",
+   "voice": "フルで聞いた〜",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "sad",
+     "move": "idle"
+    },
+    {
+     "who": "keshi",
+     "face": "smug",
+     "move": "bounce"
+    }
+   ]
+  }
+ ],
+ "tip": "気が散ったら、深呼吸して問題文を指でなぞる",
+ "cta": "脳内BGM流れる派？",
+ "hashtags": [
+  "#勉強あるある",
+  "#学生あるある",
+  "#中学生",
+  "#高校生",
+  "#テスト中"
+ ]
+}

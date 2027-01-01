@@ -1,0 +1,156 @@
+{
+ "format": "sensei",
+ "title": "【先生あるある】「質問ある人〜？」のあとの静けさ",
+ "topic": "質問タイム",
+ "hook_index": 3,
+ "hook_text": "＊誰も＊手をあげない",
+ "beats": [
+  {
+   "text": "説明＊おわり＊",
+   "speaker": "penta",
+   "voice": "よし、わかった",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "bounce"
+    },
+    {
+     "who": "keshi",
+     "face": "happy",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "「＊質問ある人＊〜？」",
+   "speaker": "kami",
+   "voice": "質問ある人…？",
+   "se": "don",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "normal",
+     "move": "idle"
+    },
+    {
+     "who": "kami",
+     "face": "smug",
+     "move": "pop"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "＊シーン＊",
+   "speaker": "keshi",
+   "voice": "……",
+   "se": "whoosh",
+   "fx": "lines",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "shock",
+     "move": "idle"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "（ほんとは＊ある＊）",
+   "speaker": "penta",
+   "voice": "聞きたい…",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "wobble"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "＊目をそらす＊",
+   "speaker": "keshi",
+   "voice": "今じゃない",
+   "se": "pop",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "sad",
+     "move": "idle"
+    },
+    {
+     "who": "keshi",
+     "face": "smug",
+     "move": "bounce"
+    }
+   ]
+  },
+  {
+   "text": "休み時間に＊聞く＊",
+   "speaker": "penta",
+   "voice": "先生、あの…",
+   "se": "kira",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "bounce"
+    },
+    {
+     "who": "keshi",
+     "face": "happy",
+     "move": "bounce"
+    }
+   ]
+  },
+  {
+   "text": "先生＊うれしそう＊",
+   "speaker": "keshi",
+   "voice": "大正解〜",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "bounce"
+    },
+    {
+     "who": "keshi",
+     "face": "happy",
+     "move": "bounce"
+    }
+   ]
+  }
+ ],
+ "tip": "聞きづらい時は休み時間に1つだけ聞く",
+ "cta": "質問できる派？",
+ "hashtags": [
+  "#勉強あるある",
+  "#学生あるある",
+  "#中学生",
+  "#高校生",
+  "#先生あるある"
+ ]
+}

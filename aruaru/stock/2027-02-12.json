@@ -1,0 +1,151 @@
+{
+ "format": "tokucho",
+ "title": "【特徴】テスト前だけ急に仲良くなる人",
+ "topic": "テスト前のノート",
+ "hook_index": 6,
+ "hook_text": "ノート＊貸して＊",
+ "beats": [
+  {
+   "text": "第＊3＊位",
+   "speaker": "penta",
+   "voice": "第3位！",
+   "se": "pop",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "pop"
+    }
+   ]
+  },
+  {
+   "text": "急に＊あいさつ＊",
+   "speaker": "keshi",
+   "voice": "おはよ〜（笑顔）",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "smug",
+     "move": "wobble"
+    },
+    {
+     "who": "keshi",
+     "face": "happy",
+     "move": "enter_right"
+    }
+   ]
+  },
+  {
+   "text": "第＊2＊位",
+   "speaker": "penta",
+   "voice": "第2位！",
+   "se": "don",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "bounce"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "「ノート＊見せて＊」",
+   "speaker": "keshi",
+   "voice": "やっぱり〜",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "smug",
+     "move": "idle"
+    },
+    {
+     "who": "keshi",
+     "face": "smug",
+     "move": "jump"
+    }
+   ]
+  },
+  {
+   "text": "第＊1＊位は…",
+   "speaker": "penta",
+   "voice": "第1位は…",
+   "se": "whoosh",
+   "fx": "lines",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "shock",
+     "move": "shake"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "shake"
+    }
+   ]
+  },
+  {
+   "text": "借りたノートが＊わからない＊",
+   "speaker": "penta",
+   "voice": "字が読めない！",
+   "se": "don",
+   "fx": "shake",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "jump"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "＊自分で＊書こう",
+   "speaker": "kami",
+   "voice": "書いてね…フフフ",
+   "se": "whoosh",
+   "fx": "flash",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "shake"
+    },
+    {
+     "who": "kami",
+     "face": "smug",
+     "move": "pop"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "jump"
+    }
+   ]
+  }
+ ],
+ "tip": "授業のノートは、その日に1行まとめを書く",
+ "cta": "ノート貸す派？借りる派？",
+ "hashtags": [
+  "#勉強あるある",
+  "#学生あるある",
+  "#中学生",
+  "#高校生",
+  "#テスト前"
+ ]
+}

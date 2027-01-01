@@ -1,0 +1,151 @@
+{
+ "format": "aruaru",
+ "title": "【あるある】新学年の教科書、においをかぐ",
+ "topic": "新しい教科書",
+ "hook_index": 4,
+ "hook_text": "新しい＊教科書＊の…",
+ "beats": [
+  {
+   "text": "新しい＊教科書＊",
+   "speaker": "penta",
+   "voice": "きたきた！",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "enter_left"
+    }
+   ]
+  },
+  {
+   "text": "パラパラ…",
+   "speaker": "penta",
+   "voice": "きれい〜",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "bounce"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "enter_right"
+    }
+   ]
+  },
+  {
+   "text": "＊においをかぐ＊",
+   "speaker": "penta",
+   "voice": "すーはー",
+   "se": "kira",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "smug",
+     "move": "wobble"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "＊わかる＊",
+   "speaker": "keshi",
+   "voice": "いいにおい〜",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "smug",
+     "move": "idle"
+    },
+    {
+     "who": "keshi",
+     "face": "happy",
+     "move": "bounce"
+    }
+   ]
+  },
+  {
+   "text": "中身を見る",
+   "speaker": "penta",
+   "voice": "…むずかしそう",
+   "se": "don",
+   "fx": "lines",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "shock",
+     "move": "jump"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "jump"
+    }
+   ]
+  },
+  {
+   "text": "＊1年で全部＊",
+   "speaker": "kami",
+   "voice": "全部やるよ…",
+   "se": "whoosh",
+   "fx": "flash",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "shake"
+    },
+    {
+     "who": "kami",
+     "face": "smug",
+     "move": "pop"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "jump"
+    }
+   ]
+  },
+  {
+   "text": "もう＊一回＊かぐ",
+   "speaker": "penta",
+   "voice": "すーはー…",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "sad",
+     "move": "wobble"
+    },
+    {
+     "who": "keshi",
+     "face": "smug",
+     "move": "bounce"
+    }
+   ]
+  }
+ ],
+ "tip": "新しい教科書は、最初に目次だけ読む",
+ "cta": "においかぐ派？",
+ "hashtags": [
+  "#勉強あるある",
+  "#学生あるある",
+  "#中学生",
+  "#高校生",
+  "#新学期"
+ ]
+}

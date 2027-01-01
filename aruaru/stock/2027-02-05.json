@@ -1,0 +1,156 @@
+{
+ "format": "sensei",
+ "title": "【先生あるある】「テスト返すぞ〜」の一瞬",
+ "topic": "テスト返却の空気",
+ "hook_index": 1,
+ "hook_text": "教室が＊一瞬で静か＊",
+ "beats": [
+  {
+   "text": "ざわざわ…",
+   "speaker": "penta",
+   "voice": "昨日のドラマさ〜",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "bounce"
+    },
+    {
+     "who": "keshi",
+     "face": "happy",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "「テスト＊返す＊ぞ〜」",
+   "speaker": "kami",
+   "voice": "テスト返すよ…",
+   "se": "don",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "shock",
+     "move": "jump"
+    },
+    {
+     "who": "kami",
+     "face": "smug",
+     "move": "pop"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "jump"
+    }
+   ]
+  },
+  {
+   "text": "＊シーン＊",
+   "speaker": "keshi",
+   "voice": "……",
+   "se": "whoosh",
+   "fx": "lines",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "shake"
+    },
+    {
+     "who": "keshi",
+     "face": "panic",
+     "move": "shake"
+    }
+   ]
+  },
+  {
+   "text": "名前順＊カウント＊",
+   "speaker": "penta",
+   "voice": "あと5人…",
+   "se": "don",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "wobble"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "＊前の人＊の顔",
+   "speaker": "penta",
+   "voice": "あの顔はまずい",
+   "se": "pop",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "shock",
+     "move": "idle"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "＊自分の番＊",
+   "speaker": "penta",
+   "voice": "い、いってきます",
+   "se": "don",
+   "fx": "shake",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "shake"
+    },
+    {
+     "who": "keshi",
+     "face": "sad",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "＊平均点＊発表",
+   "speaker": "keshi",
+   "voice": "そっちが気になる",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "sad",
+     "move": "idle"
+    },
+    {
+     "who": "keshi",
+     "face": "smug",
+     "move": "bounce"
+    }
+   ]
+  }
+ ],
+ "tip": "返ってきたら、まず1問だけ解き直す",
+ "cta": "平均点気にする派？",
+ "hashtags": [
+  "#勉強あるある",
+  "#学生あるある",
+  "#中学生",
+  "#高校生",
+  "#先生あるある"
+ ]
+}

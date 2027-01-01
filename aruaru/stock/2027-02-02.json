@@ -1,0 +1,151 @@
+{
+ "format": "tokucho",
+ "title": "【特徴】学年末テストで本気出す人",
+ "topic": "学年末テスト",
+ "hook_index": 6,
+ "hook_text": "今年の＊ラスト＊",
+ "beats": [
+  {
+   "text": "第＊3＊位",
+   "speaker": "penta",
+   "voice": "第3位！",
+   "se": "pop",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "pop"
+    }
+   ]
+  },
+  {
+   "text": "範囲が＊1年分＊",
+   "speaker": "keshi",
+   "voice": "範囲ひろすぎ〜",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "shock",
+     "move": "jump"
+    },
+    {
+     "who": "keshi",
+     "face": "smug",
+     "move": "enter_right"
+    }
+   ]
+  },
+  {
+   "text": "第＊2＊位",
+   "speaker": "penta",
+   "voice": "第2位！",
+   "se": "don",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "bounce"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "4月のノート＊発掘＊",
+   "speaker": "keshi",
+   "voice": "字が読めない",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "smug",
+     "move": "wobble"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "jump"
+    }
+   ]
+  },
+  {
+   "text": "第＊1＊位は…",
+   "speaker": "penta",
+   "voice": "第1位は…",
+   "se": "whoosh",
+   "fx": "lines",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "shock",
+     "move": "shake"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "shake"
+    }
+   ]
+  },
+  {
+   "text": "「＊来年から＊本気」",
+   "speaker": "penta",
+   "voice": "来年から本気！",
+   "se": "don",
+   "fx": "shake",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "smug",
+     "move": "jump"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "＊今年＊は？",
+   "speaker": "kami",
+   "voice": "今年は…？",
+   "se": "whoosh",
+   "fx": "flash",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "shake"
+    },
+    {
+     "who": "kami",
+     "face": "smug",
+     "move": "pop"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "jump"
+    }
+   ]
+  }
+ ],
+ "tip": "1年分は、まちがえた問題だけ先に見る",
+ "cta": "学年末テストいつ？",
+ "hashtags": [
+  "#勉強あるある",
+  "#学生あるある",
+  "#中学生",
+  "#高校生",
+  "#学年末テスト"
+ ]
+}

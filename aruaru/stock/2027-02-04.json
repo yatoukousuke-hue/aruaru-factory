@@ -1,0 +1,156 @@
+{
+ "format": "senshuken",
+ "title": "【選手権】寒い朝の二度寝の言い訳選手権",
+ "topic": "二度寝の言い訳",
+ "hook_index": 6,
+ "hook_text": "＊優勝＊はどれ？",
+ "beats": [
+  {
+   "text": "二度寝＊選手権＊！",
+   "speaker": "keshi",
+   "voice": "二度寝選手権〜！",
+   "se": "pop",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "pop"
+    },
+    {
+     "who": "keshi",
+     "face": "happy",
+     "move": "enter_right"
+    }
+   ]
+  },
+  {
+   "text": "エントリー＊1＊",
+   "speaker": "penta",
+   "voice": "布団があったかい",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "smug",
+     "move": "wobble"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "布団は＊悪くない＊",
+   "speaker": "keshi",
+   "voice": "布団は無実",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "smug",
+     "move": "idle"
+    },
+    {
+     "who": "keshi",
+     "face": "smug",
+     "move": "bounce"
+    }
+   ]
+  },
+  {
+   "text": "エントリー＊2＊",
+   "speaker": "penta",
+   "voice": "目を休めてた",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "bounce"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "＊30分＊休めた",
+   "speaker": "keshi",
+   "voice": "休めすぎ〜",
+   "se": "don",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "shock",
+     "move": "jump"
+    },
+    {
+     "who": "keshi",
+     "face": "smug",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "エントリー＊3＊",
+   "speaker": "penta",
+   "voice": "夢で勉強してた",
+   "se": "whoosh",
+   "fx": "lines",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "shake"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "shake"
+    }
+   ]
+  },
+  {
+   "text": "＊優勝＊",
+   "speaker": "kami",
+   "voice": "夢の中…満点…",
+   "se": "kira",
+   "fx": "flash",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "shake"
+    },
+    {
+     "who": "kami",
+     "face": "smug",
+     "move": "pop"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "jump"
+    }
+   ]
+  }
+ ],
+ "tip": "目覚ましは布団から手が届かない所へ",
+ "cta": "二度寝する派？しない派？",
+ "hashtags": [
+  "#勉強あるある",
+  "#学生あるある",
+  "#中学生",
+  "#高校生",
+  "#冬の朝"
+ ]
+}

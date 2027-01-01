@@ -1,0 +1,146 @@
+{
+ "format": "aruaru",
+ "title": "【あるある】雪の日の朝、期待しすぎる",
+ "topic": "雪の日の休校期待",
+ "hook_index": 4,
+ "hook_text": "＊休校＊…かも？",
+ "beats": [
+  {
+   "text": "外が＊まっしろ＊",
+   "speaker": "penta",
+   "voice": "雪だー！",
+   "se": "pop",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "enter_left"
+    }
+   ]
+  },
+  {
+   "text": "これは＊休校＊",
+   "speaker": "penta",
+   "voice": "休校よゆ〜！",
+   "se": "kira",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "smug",
+     "move": "bounce"
+    }
+   ]
+  },
+  {
+   "text": "連絡＊待ち＊",
+   "speaker": "keshi",
+   "voice": "まだ連絡ないね",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "smug",
+     "move": "idle"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "enter_right"
+    }
+   ]
+  },
+  {
+   "text": "ピロン",
+   "speaker": "penta",
+   "voice": "きた！",
+   "se": "don",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "shock",
+     "move": "jump"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "「＊通常登校＊」",
+   "speaker": "kami",
+   "voice": "通常どおり…",
+   "se": "whoosh",
+   "fx": "flash",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "shake"
+    },
+    {
+     "who": "kami",
+     "face": "smug",
+     "move": "pop"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "jump"
+    }
+   ]
+  },
+  {
+   "text": "宿題＊やってない＊",
+   "speaker": "penta",
+   "voice": "宿題やってない！",
+   "se": "don",
+   "fx": "shake",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "shake"
+    },
+    {
+     "who": "keshi",
+     "face": "sad",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "そして＊すべる＊",
+   "speaker": "keshi",
+   "voice": "足元気をつけて〜",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "sad",
+     "move": "wobble"
+    },
+    {
+     "who": "keshi",
+     "face": "smug",
+     "move": "bounce"
+    }
+   ]
+  }
+ ],
+ "tip": "期待より先に、前の日に宿題を終える",
+ "cta": "休校期待する派？しない派？",
+ "hashtags": [
+  "#勉強あるある",
+  "#学生あるある",
+  "#中学生",
+  "#高校生",
+  "#雪の日"
+ ]
+}
