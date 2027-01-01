@@ -1,0 +1,175 @@
+{
+ "format": "aruaru",
+ "title": "【あるある】テスト返却、めくる前の顔",
+ "topic": "テスト返却",
+ "hook_index": 5,
+ "hook_text": "めくる＊0.5秒前＊",
+ "beats": [
+  {
+   "text": "テスト＊返却＊",
+   "speaker": "keshi",
+   "voice": "テスト返すよ〜",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "normal",
+     "move": "enter_left"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "enter_right"
+    }
+   ]
+  },
+  {
+   "text": "たぶん＊80点＊",
+   "speaker": "penta",
+   "voice": "よゆ〜よゆ〜",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "smug",
+     "move": "wobble"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "＊呼ばれた＊",
+   "speaker": "penta",
+   "voice": "……呼ばれた",
+   "se": "don",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "shock",
+     "move": "jump"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "＊裏返し＊で受け取る",
+   "speaker": "penta",
+   "voice": "見ない見ない",
+   "se": "whoosh",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "wobble"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "そ〜っと＊めくる＊",
+   "speaker": "penta",
+   "voice": "そ〜っと……",
+   "se": "pop",
+   "fx": "lines",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "shake"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "shake"
+    }
+   ]
+  },
+  {
+   "text": "＊12点＊",
+   "speaker": "kami",
+   "voice": "12点…フフフ…",
+   "se": "whoosh",
+   "fx": "flash",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "shake"
+    },
+    {
+     "who": "kami",
+     "face": "smug",
+     "move": "pop"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "jump"
+    }
+   ]
+  },
+  {
+   "text": "＊裏に戻す＊",
+   "speaker": "penta",
+   "voice": "見なかったことに",
+   "se": "don",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "sad",
+     "move": "idle"
+    },
+    {
+     "who": "keshi",
+     "face": "sad",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "＊名前＊ちがう",
+   "speaker": "keshi",
+   "voice": "それ、ぼくのテスト",
+   "se": "don",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "shock",
+     "move": "jump"
+    },
+    {
+     "who": "keshi",
+     "face": "sad",
+     "move": "shake"
+    }
+   ]
+  }
+ ],
+ "tip": "返ってきた日にまちがい3問だけ解き直し",
+ "cta": "すぐ見る派？そっと派？",
+ "hashtags": [
+  "#勉強あるある",
+  "#学生あるある",
+  "#中学生",
+  "#高校生",
+  "#テスト返却"
+ ]
+}

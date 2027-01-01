@@ -1,0 +1,165 @@
+{
+ "format": "aruaru",
+ "title": "【あるある】5分だけスマホ、のはずが…",
+ "topic": "5分だけスマホ",
+ "hook_index": 5,
+ "hook_text": "＊5分＊のはずが…",
+ "beats": [
+  {
+   "text": "休けい＊5分＊",
+   "speaker": "penta",
+   "voice": "5分だけ休けい！",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "enter_left"
+    }
+   ]
+  },
+  {
+   "text": "スマホ＊ちょっと＊",
+   "speaker": "penta",
+   "voice": "ちょっとだけ…",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "smug",
+     "move": "wobble"
+    }
+   ]
+  },
+  {
+   "text": "動画＊1本だけ＊",
+   "speaker": "penta",
+   "voice": "1本だけ！",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "bounce"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "enter_right"
+    }
+   ]
+  },
+  {
+   "text": "＊次の動画＊",
+   "speaker": "keshi",
+   "voice": "もう次の動画〜",
+   "se": "whoosh",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "idle"
+    },
+    {
+     "who": "keshi",
+     "face": "smug",
+     "move": "bounce"
+    }
+   ]
+  },
+  {
+   "text": "ふと＊時計＊",
+   "speaker": "penta",
+   "voice": "……ん？",
+   "se": "don",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "shock",
+     "move": "jump"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "＊2時間＊",
+   "speaker": "kami",
+   "voice": "2時間…フフフ…",
+   "se": "whoosh",
+   "fx": "flash",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "shake"
+    },
+    {
+     "who": "kami",
+     "face": "smug",
+     "move": "pop"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "jump"
+    }
+   ]
+  },
+  {
+   "text": "5分とは",
+   "speaker": "keshi",
+   "voice": "それ毎回言ってるやつ〜",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "sad",
+     "move": "idle"
+    },
+    {
+     "who": "keshi",
+     "face": "smug",
+     "move": "bounce"
+    }
+   ]
+  },
+  {
+   "text": "この動画も＊5分＊",
+   "speaker": "penta",
+   "voice": "この動画見たら寝る",
+   "se": "don",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "smug",
+     "move": "wobble"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "shake"
+    }
+   ]
+  }
+ ],
+ "tip": "休けい中はスマホを別の部屋へ",
+ "cta": "見ちゃう派？がまん派？",
+ "hashtags": [
+  "#勉強あるある",
+  "#学生あるある",
+  "#中学生",
+  "#高校生",
+  "#スマホ"
+ ]
+}

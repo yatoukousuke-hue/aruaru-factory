@@ -1,0 +1,53 @@
+# あるあるショートを毎日クラウドで1本つくる（Macは使わない）
+# できた動画は GitHub の「Releases」に置かれる → 週1回 Claude が Metricool で YouTube に予約投稿する
+name: aruaru
+
+on:
+  schedule:
+    - cron: "17 8 * * 0,1,3,5"  # 日・月・水・金の 17:17（日本時間）＝月17本前後（Metricool無料枠20本に収まる）
+  workflow_dispatch: {}        # 手動で動かすボタン
+
+permissions:
+  contents: write
+
+concurrency: aruaru
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    services:
+      voicevox:
+        image: voicevox/voicevox_engine:cpu-latest
+        ports: ["50021:50021"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 道具を入れる
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-cjk fonts-noto-cjk-extra
+          pip install -q pillow numpy pyyaml
+
+      - name: VOICEVOXの起動を待つ
+        run: |
+          for i in $(seq 1 60); do curl -sf localhost:50021/version && exit 0; sleep 3; done
+          echo "VOICEVOXが起動しませんでした"; exit 1
+
+      - name: 1本つくる（自動チェックつき）
+        run: python aruaru/cloud_run.py --out out
+
+      - name: Releases に置く
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG=$(python -c "import json;print(json.load(open('out/meta.json'))['tag'])")
+          TITLE=$(python -c "import json;print(json.load(open('out/meta.json'))['title'])")
+          gh release create "$TAG" out/aruaru.mp4 out/meta.json --title "$TITLE" --notes-file out/description.txt
+
+      - name: 使った台本を記録
+        run: |
+          git config user.name "aruaru-bot"
+          git config user.email "aruaru-bot@users.noreply.github.com"
+          git add aruaru/stock/_used.json
+          git commit -m "使った台本を記録" && git push || echo "変更なし"

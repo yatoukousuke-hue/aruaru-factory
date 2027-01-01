@@ -1,0 +1,63 @@
+# ===== 切り抜き自動化 設定ファイル =====
+# 出力先（iCloud Drive。iPhoneの「ファイル」アプリから見られる）
+output_dir: "~/Library/Mobile Documents/com~apple~CloudDocs/切り抜き"
+work_dir: "~/kirinuki_work"
+
+whisper_model: "mlx-community/whisper-large-v3-turbo"
+claude_model: "sonnet"        # 候補選び。安く回すなら haiku
+
+candidates_per_day: 3          # 毎朝出す候補の数
+long:
+  min_sec: 240                 # 横長動画の長さ（4〜8分）
+  max_sec: 480
+short:
+  max_sec: 59                  # ショートの長さ
+  per_candidate: 2             # 1候補からショートを何本作るか
+
+font: "Hiragino Sans"
+# サムネ用フォント（Mac標準のヒラギノ角ゴ W8）
+thumb_font: "/System/Library/Fonts/ヒラギノ角ゴシック W8.ttc"
+
+# ===== ミーム風の演出 =====
+# ズーム・ツッコミテロップ・効果音（効果音はその場で合成するので権利の心配なし）
+meme:
+  enabled: true
+  long: true          # 横長にも入れる（false ならショートだけ）
+
+# ===== 勉強・学生あるあるショート（キャラ：ペンタ・ケシ・カミ） =====
+# 対象は中高生（13歳以上）。小学生向けにしない（「子ども向け」設定になると広告収入が大きく下がるため）
+aruaru:
+  enabled: true
+  per_day: 2                 # 1日に作る本数（形式は5種類を順番に回す）
+  bgm_volume: 0.32           # BGMの大きさ（声のときは自動で下がる）
+  voicevox:                  # 声（VOICEVOXアプリを起動しておく。なければ字幕だけで作る）
+    enabled: true
+    speed: 1.35               # 話す速さ（ショートはテンポ重視）
+    intonation: 1.3           # 抑揚（大きいほど感情が出る）
+    face_styles:              # 表情ごとに声のスタイルを変える
+      penta: {panic: "なみだめ", sad: "ヘロヘロ", smug: "ツンツン"}
+      kami: {smug: "クイーン", happy: "クイーン", normal: "クイーン"}
+    voices:                  # キャラごとの声（どれも商用OK・クレジット必須。概要欄に自動で入る）
+      penta: "ずんだもん"      # ※話者ごとに規約が違うので、変えるときは公式サイトで確認
+      keshi: "春日部つむぎ"
+      kami: "波音リツ"
+  compile:                   # 週1の総集編（横長）
+    enabled: true
+    weekday: 6               # 0=月 … 6=日
+    min_videos: 12           # たまった本数がこれ以上なら作る
+
+# ===== 自動化 =====
+# true：毎朝、いちばん良い候補をClaudeのタイトル案1・テロップ案1で自動書き出し
+#       （気に入らなければ render.py で作り直せる）
+auto_render: true
+
+# YouTubeへの自動アップロード（upload.py）。最初は false のまま運用を確認してから。
+# 注意：Google Cloudの審査前のAPIでは、アップした動画は「非公開」に固定されます。
+upload:
+  enabled: false
+  privacy: "private"         # private / unlisted / public（審査通過後）
+  publish_hour: 19           # 公開予約の時刻（審査通過後に有効）
+  category_id: "20"          # 20 = ゲーム
+
+# 麻雀の切り抜き元は Mac 版（kirinuki）で管理
+sources: []

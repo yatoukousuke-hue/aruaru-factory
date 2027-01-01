@@ -1,0 +1,156 @@
+{
+ "format": "senshuken",
+ "title": "【選手権】勉強しない言い訳選手権",
+ "topic": "勉強しない言い訳",
+ "hook_index": 6,
+ "hook_text": "言い訳の＊優勝＊は？",
+ "beats": [
+  {
+   "text": "言い訳＊選手権＊！",
+   "speaker": "keshi",
+   "voice": "言い訳選手権〜！",
+   "se": "pop",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "pop"
+    },
+    {
+     "who": "keshi",
+     "face": "happy",
+     "move": "enter_right"
+    }
+   ]
+  },
+  {
+   "text": "エントリー＊1＊",
+   "speaker": "penta",
+   "voice": "やる気待ち！",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "smug",
+     "move": "wobble"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "一生＊来ない＊",
+   "speaker": "keshi",
+   "voice": "一生来ないやつ〜",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "smug",
+     "move": "idle"
+    },
+    {
+     "who": "keshi",
+     "face": "smug",
+     "move": "bounce"
+    }
+   ]
+  },
+  {
+   "text": "エントリー＊2＊",
+   "speaker": "penta",
+   "voice": "机がせまい！",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "bounce"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "机は＊悪くない＊",
+   "speaker": "keshi",
+   "voice": "机は悪くない",
+   "se": "don",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "shock",
+     "move": "jump"
+    },
+    {
+     "who": "keshi",
+     "face": "smug",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "エントリー＊3＊",
+   "speaker": "penta",
+   "voice": "今日…寒いから",
+   "se": "whoosh",
+   "fx": "lines",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "shake"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "shake"
+    }
+   ]
+  },
+  {
+   "text": "＊優勝＊",
+   "speaker": "kami",
+   "voice": "優勝…12点…",
+   "se": "kira",
+   "fx": "flash",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "shake"
+    },
+    {
+     "who": "kami",
+     "face": "smug",
+     "move": "pop"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "jump"
+    }
+   ]
+  }
+ ],
+ "tip": "やる気は待たずに5分だけ始める",
+ "cta": "よく使う言い訳どれ？",
+ "hashtags": [
+  "#勉強あるある",
+  "#学生あるある",
+  "#中学生",
+  "#高校生",
+  "#言い訳"
+ ]
+}

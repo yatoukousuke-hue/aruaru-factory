@@ -1,0 +1,161 @@
+{
+ "format": "quiz",
+ "title": "【1秒クイズ】「あさって」の次の日は？",
+ "topic": "1秒クイズ日付",
+ "hook_index": 3,
+ "hook_text": "＊大人も＊迷う",
+ "beats": [
+  {
+   "text": "1秒で＊答えて＊！",
+   "speaker": "penta",
+   "voice": "1秒で答えて！",
+   "se": "pop",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "pop"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "enter_right"
+    }
+   ]
+  },
+  {
+   "text": "あさっての＊次の日＊は？",
+   "speaker": "kami",
+   "voice": "あさっての次は？",
+   "se": "whoosh",
+   "fx": "lines",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "shock",
+     "move": "jump"
+    },
+    {
+     "who": "kami",
+     "face": "smug",
+     "move": "pop"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "3・2・1…",
+   "speaker": "keshi",
+   "voice": "3、2、1…",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "shake"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "bounce"
+    }
+   ]
+  },
+  {
+   "text": "＊しあさって＊！",
+   "speaker": "penta",
+   "voice": "しあさって！",
+   "se": "don",
+   "fx": "shake",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "smug",
+     "move": "jump"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "＊正解＊！",
+   "speaker": "keshi",
+   "voice": "正解！",
+   "se": "kira",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "bounce"
+    },
+    {
+     "who": "keshi",
+     "face": "happy",
+     "move": "bounce"
+    }
+   ]
+  },
+  {
+   "text": "その次は？",
+   "speaker": "kami",
+   "voice": "じゃあその次は？",
+   "se": "whoosh",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "shock",
+     "move": "idle"
+    },
+    {
+     "who": "kami",
+     "face": "smug",
+     "move": "pop"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "＊知らない＊！",
+   "speaker": "penta",
+   "voice": "……知らない！",
+   "se": "don",
+   "fx": "shake",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "shake"
+    },
+    {
+     "who": "keshi",
+     "face": "smug",
+     "move": "bounce"
+    }
+   ]
+  }
+ ],
+ "tip": "言葉の意味は辞書で確かめる",
+ "cta": "しあさっての次、言える？",
+ "hashtags": [
+  "#勉強あるある",
+  "#学生あるある",
+  "#中学生",
+  "#高校生",
+  "#クイズ"
+ ]
+}

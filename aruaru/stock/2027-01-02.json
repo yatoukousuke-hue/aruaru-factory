@@ -1,0 +1,151 @@
+{
+ "format": "tokucho",
+ "title": "【特徴】冬の朝、布団から出られない人",
+ "topic": "冬の朝の布団",
+ "hook_index": 6,
+ "hook_text": "＊あと5分＊が30分",
+ "beats": [
+  {
+   "text": "第＊3＊位",
+   "speaker": "penta",
+   "voice": "第3位！",
+   "se": "pop",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "pop"
+    }
+   ]
+  },
+  {
+   "text": "アラーム＊5個＊",
+   "speaker": "keshi",
+   "voice": "全部止めてる〜",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "smug",
+     "move": "wobble"
+    },
+    {
+     "who": "keshi",
+     "face": "smug",
+     "move": "enter_right"
+    }
+   ]
+  },
+  {
+   "text": "第＊2＊位",
+   "speaker": "penta",
+   "voice": "第2位！",
+   "se": "don",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "bounce"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "布団で＊着替える＊",
+   "speaker": "keshi",
+   "voice": "布団が更衣室",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "smug",
+     "move": "wobble"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "jump"
+    }
+   ]
+  },
+  {
+   "text": "第＊1＊位は…",
+   "speaker": "penta",
+   "voice": "そして第1位…",
+   "se": "whoosh",
+   "fx": "lines",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "shock",
+     "move": "shake"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "shake"
+    }
+   ]
+  },
+  {
+   "text": "あと＊5分＊",
+   "speaker": "penta",
+   "voice": "あと5分だけ…",
+   "se": "don",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "sad",
+     "move": "wobble"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "＊30分後＊",
+   "speaker": "kami",
+   "voice": "遅刻…フフフ…",
+   "se": "whoosh",
+   "fx": "flash",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "shake"
+    },
+    {
+     "who": "kami",
+     "face": "smug",
+     "move": "pop"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "jump"
+    }
+   ]
+  }
+ ],
+ "tip": "起きたらカーテンを開けて光をあびる",
+ "cta": "アラーム1個派？5個派？",
+ "hashtags": [
+  "#勉強あるある",
+  "#学生あるある",
+  "#中学生",
+  "#高校生",
+  "#冬の朝"
+ ]
+}

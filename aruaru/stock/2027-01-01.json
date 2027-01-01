@@ -1,0 +1,170 @@
+{
+ "format": "aruaru",
+ "title": "【あるある】冬休み明け、宿題が“見つからない”",
+ "topic": "冬休みの宿題",
+ "hook_index": 5,
+ "hook_text": "宿題、＊どこいった？＊",
+ "beats": [
+  {
+   "text": "始業式の＊朝＊",
+   "speaker": "penta",
+   "voice": "よゆ〜よゆ〜！",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "enter_left"
+    }
+   ]
+  },
+  {
+   "text": "宿題は？",
+   "speaker": "keshi",
+   "voice": "宿題は？",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "idle"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "enter_right"
+    }
+   ]
+  },
+  {
+   "text": "＊カバンに＊ある",
+   "speaker": "penta",
+   "voice": "カバンにあるし",
+   "se": "whoosh",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "smug",
+     "move": "wobble"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "…ない",
+   "speaker": "penta",
+   "voice": "……ない",
+   "se": "don",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "shock",
+     "move": "jump"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "＊机にも＊ない！",
+   "speaker": "penta",
+   "voice": "机にもない！？",
+   "se": "don",
+   "fx": "shake",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "shake"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "＊最初から＊ない",
+   "speaker": "kami",
+   "voice": "やってないから…",
+   "se": "whoosh",
+   "fx": "flash",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "shake"
+    },
+    {
+     "who": "kami",
+     "face": "smug",
+     "move": "pop"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "jump"
+    }
+   ]
+  },
+  {
+   "text": "探す＊フリ＊",
+   "speaker": "keshi",
+   "voice": "それ毎回言ってるやつ〜",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "sad",
+     "move": "idle"
+    },
+    {
+     "who": "keshi",
+     "face": "smug",
+     "move": "bounce"
+    }
+   ]
+  },
+  {
+   "text": "…＊家に忘れた＊",
+   "speaker": "penta",
+   "voice": "家に忘れました！",
+   "se": "don",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "smug",
+     "move": "jump"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "shake"
+    }
+   ]
+  }
+ ],
+ "tip": "終わった宿題からカバンへ",
+ "cta": "最終日派？コツコツ派？",
+ "hashtags": [
+  "#勉強あるある",
+  "#学生あるある",
+  "#中学生",
+  "#高校生",
+  "#冬休み"
+ ]
+}

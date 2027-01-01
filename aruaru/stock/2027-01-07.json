@@ -1,0 +1,151 @@
+{
+ "format": "tokucho",
+ "title": "【特徴】受験生になりきれてない人",
+ "topic": "受験生の特徴",
+ "hook_index": 6,
+ "hook_text": "＊明日から本気＊の人",
+ "beats": [
+  {
+   "text": "第＊3＊位",
+   "speaker": "penta",
+   "voice": "第3位！",
+   "se": "pop",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "pop"
+    }
+   ]
+  },
+  {
+   "text": "参考書＊新品＊",
+   "speaker": "keshi",
+   "voice": "1ページも開いてない",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "smug",
+     "move": "wobble"
+    },
+    {
+     "who": "keshi",
+     "face": "smug",
+     "move": "enter_right"
+    }
+   ]
+  },
+  {
+   "text": "第＊2＊位",
+   "speaker": "penta",
+   "voice": "第2位！",
+   "se": "don",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "bounce"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "計画表に＊3時間＊",
+   "speaker": "keshi",
+   "voice": "計画表だけ満点",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "smug",
+     "move": "wobble"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "jump"
+    }
+   ]
+  },
+  {
+   "text": "第＊1＊位は…",
+   "speaker": "penta",
+   "voice": "第1位は…",
+   "se": "whoosh",
+   "fx": "lines",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "shock",
+     "move": "shake"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "shake"
+    }
+   ]
+  },
+  {
+   "text": "「＊明日から本気＊」",
+   "speaker": "penta",
+   "voice": "明日から本気！",
+   "se": "don",
+   "fx": "shake",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "smug",
+     "move": "jump"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "その明日＊来ない＊",
+   "speaker": "kami",
+   "voice": "明日は来ない…",
+   "se": "whoosh",
+   "fx": "flash",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "shake"
+    },
+    {
+     "who": "kami",
+     "face": "smug",
+     "move": "pop"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "jump"
+    }
+   ]
+  }
+ ],
+ "tip": "計画は5分で作ってすぐ1問目",
+ "cta": "計画好き派？即やる派？",
+ "hashtags": [
+  "#勉強あるある",
+  "#学生あるある",
+  "#中学生",
+  "#高校生",
+  "#受験生"
+ ]
+}

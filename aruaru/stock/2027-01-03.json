@@ -1,0 +1,157 @@
+{
+ "format": "quiz",
+ "title": "【1秒クイズ】「一石二鳥」鳥は何羽？",
+ "topic": "四字熟語クイズ",
+ "hook_index": 3,
+ "hook_text": "＊9割＊まちがえる",
+ "beats": [
+  {
+   "text": "1秒で＊答えて＊！",
+   "speaker": "keshi",
+   "voice": "1秒で答えて！",
+   "se": "pop",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "happy",
+     "move": "enter_left"
+    },
+    {
+     "who": "keshi",
+     "face": "happy",
+     "move": "pop"
+    }
+   ]
+  },
+  {
+   "text": "一石二鳥、鳥は＊何羽＊？",
+   "speaker": "kami",
+   "voice": "鳥は何羽？フフフ…",
+   "se": "whoosh",
+   "fx": "lines",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "shock",
+     "move": "jump"
+    },
+    {
+     "who": "kami",
+     "face": "smug",
+     "move": "pop"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "3・2・1…",
+   "speaker": "keshi",
+   "voice": "3、2、1…",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "panic",
+     "move": "shake"
+    },
+    {
+     "who": "keshi",
+     "face": "normal",
+     "move": "bounce"
+    }
+   ]
+  },
+  {
+   "text": "＊1羽＊！",
+   "speaker": "penta",
+   "voice": "1羽！よゆ〜！",
+   "se": "don",
+   "fx": "shake",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "smug",
+     "move": "jump"
+    },
+    {
+     "who": "keshi",
+     "face": "shock",
+     "move": "idle"
+    }
+   ]
+  },
+  {
+   "text": "＊ブー＊",
+   "speaker": "keshi",
+   "voice": "ブー！2羽",
+   "se": "don",
+   "fx": "zoom",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "shock",
+     "move": "jump"
+    },
+    {
+     "who": "keshi",
+     "face": "smug",
+     "move": "wobble"
+    }
+   ]
+  },
+  {
+   "text": "＊二鳥＊って書いてある",
+   "speaker": "keshi",
+   "voice": "二鳥って書いてある",
+   "se": "pop",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "sad",
+     "move": "idle"
+    },
+    {
+     "who": "keshi",
+     "face": "smug",
+     "move": "bounce"
+    }
+   ]
+  },
+  {
+   "text": "読めば＊わかる＊",
+   "speaker": "penta",
+   "voice": "読めばよかった…",
+   "se": "don",
+   "fx": "none",
+   "cast": [
+    {
+     "who": "penta",
+     "face": "sad",
+     "move": "wobble"
+    },
+    {
+     "who": "keshi",
+     "face": "happy",
+     "move": "bounce"
+    }
+   ]
+  }
+ ],
+ "tip": "四字熟語は1字ずつ意味を見る",
+ "cta": "1秒で答えられた？",
+ "hashtags": [
+  "#勉強あるある",
+  "#学生あるある",
+  "#中学生",
+  "#高校生",
+  "#四字熟語",
+  "#クイズ"
+ ]
+}
